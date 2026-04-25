@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up — Connect</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="/index.html" class="brand">Connect</a>
+      <div class="nav-links" id="nav-links"></div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="form-card">
+      <h2>Create Account</h2>
+      <div id="alert"></div>
+      <form id="auth-form" data-mode="register">
+        <div class="field">
+          <label>Username</label>
+          <input type="text" name="username" required pattern="[a-zA-Z0-9_]{3,20}"
+                 title="3-20 letters, numbers, or underscores"/>
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" name="email" required />
+        </div>
+        <div class="field">
+          <label>Password</label>
+          <input type="password" name="password" required minlength="6" />
+        </div>
+        <div class="field">
+          <label>Bio (optional)</label>
+          <textarea name="bio" rows="2" maxlength="200"></textarea>
+        </div>
+        <button class="btn btn-block" type="submit">Sign Up</button>
+      </form>
+      <p style="text-align:center;margin-top:1rem;font-size:0.9rem;">
+        Already have an account? <a href="/login.html">Login</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/nav.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
